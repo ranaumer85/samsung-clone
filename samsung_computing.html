@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computing - Galaxy Book - Samsung</title>
+    <link rel="stylesheet" href="samsung_website_project.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background: #f0f2f5; color: #000; }
+        .back-home { padding: 20px; display: inline-block; color: #000; text-decoration: none; font-weight: bold; }
+        
+        .hero-banner { max-width: 1200px; margin: 0 auto; padding: 40px; display: flex; align-items: center; gap: 40px; flex-wrap: wrap; background: #ffffff; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.03); }
+        .details { flex: 1; min-width: 300px; }
+        .visual { flex: 1; min-width: 300px; }
+        .visual img { width: 100%; border-radius: 12px; height: 300px; object-fit: cover; }
+        
+        h1 { font-size: 2.8rem; margin: 15px 0; }
+        .tag { display: inline-block; background: #0066cc; color: white; padding: 5px 12px; border-radius: 4px; font-size: 12px; font-weight: bold; text-transform: uppercase; }
+        
+        /* Grid Layout for More Devices */
+        .section-title { text-align: center; font-size: 2rem; margin: 50px 0 20px; font-weight: bold; }
+        .grid { max-width: 1200px; margin: 0 auto 50px; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; padding: 0 20px; }
+        .comp-card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 8px rgba(0,0,0,0.04); text-align: center; transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .comp-card:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,0.08); }
+        .comp-card img { width: 100%; height: 180px; object-fit: contain; margin-bottom: 15px; border-radius: 6px; }
+        .comp-card h3 { margin: 10px 0 5px; font-size: 18px; }
+        .comp-card p { font-size: 13px; color: #666; min-height: 40px; }
+        
+        .btn { display: inline-block; padding: 10px 20px; background: #000; color: #fff; text-decoration: none; border-radius: 20px; margin-top: 15px; font-size: 13px; font-weight: bold; transition: background 0.3s; }
+        .btn:hover { background: #333; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <a href="#" class="logo">SAMSUNG</a>
+        <nav class="nav-links">
+            <a href="samsung_Mobile_section.html">Mobile</a>
+            <a href="samsung_Audio_and_TV.html">TV & Audio</a>
+            <a href="samsung_Appaliances.html">Appliances</a>
+            <a href="samsung_computing.html">Computing</a>
+            <a href="samsung_display.html">Displays</a>
+        </nav>
+        <div class="nav-icons">
+            <a href="samsung_search.html"><img src="assets/icons/search.png" alt=""></a>
+            <a href="samsung_shopping_card.html"><img src="assets/icons/shopping-bag.png" alt=""></a>
+            <a href="samsung_account.html"><img src="assets/icons/user (1).png" alt=""></a>
+        </div>
+    </header>
+    <a href="index.html" class="back-home">← Back to Home</a>
+    
+    <div class="hero-banner">
+        <div class="details">
+            <span class="tag">Snapdragon X Elite</span>
+            <h1>Galaxy Book4 Edge</h1>
+            <p>Next-gen AI processing meets stunning performance. Extremely lightweight design crafted for effortless productivity and ecosystem integration anywhere.</p>
+            <a href="#" class="btn">Pre-Order Now</a>
+        </div>
+        <div class="visual">
+            <img src="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?q=80&w=800" alt="Galaxy Book4 Edge">
+        </div>
+    </div>
+
+    <h2 class="section-title">Explore the Galaxy Computing Lineup</h2>
+
+    <div class="grid">
+        
+        <div class="comp-card">
+            <img src="https://images.unsplash.com/photo-1603302576837-37561b2e2302?q=80&w=500" alt="Book4 Ultra">
+            <span class="tag" style="background:#000;">Intel Core Ultra 9</span>
+            <h3>Galaxy Book4 Ultra</h3>
+            <p>Our most powerful laptop yet, featuring NVIDIA GeForce RTX graphics.</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+
+        <div class="comp-card">
+            <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?q=80&w=500" alt="Book4 Pro 360">
+            <span class="tag" style="background:#28a745;">2-in-1 Touchscreen</span>
+            <h3>Galaxy Book4 Pro 360</h3>
+            <p>A versatile 360° rotating screen equipped with the responsive S Pen.</p>
+            <a href="#" class="btn">Explore</a>
+        </div>
+
+        <div class="comp-card">
+            <img src="https://images.unsplash.com/photo-1496181130204-755241524eab?q=80&w=500" alt="Book4 Pro">
+            <span class="tag">Intel Core Ultra 7</span>
+            <h3>Galaxy Book4 Pro</h3>
+            <p>Ultra-thin premium aluminum chassis paired with a dynamic AMOLED 2X display.</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+
+        <div class="comp-card">
+            <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?q=80&w=500" alt="Book4 360">
+            <span class="tag" style="background:#6f42c1;">S Pen Included</span>
+            <h3>Galaxy Book4 360</h3>
+            <p>Smart productivity at an incredible value with flexible fold-back design.</p>
+            <a href="#" class="btn">View Offers</a>
+        </div>
+
+        <div class="comp-card">
+            <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?q=80&w=500" alt="Tab S10 Ultra">
+            <span class="tag" style="background:#dc3545;">Android Tablet</span>
+            <h3>Galaxy Tab S10 Ultra</h3>
+            <p>Massive 14.6" screen built for digital canvas artwork and fast mobile gaming.</p>
+            <a href="#" class="btn">Buy Now</a>
+        </div>
+
+        <div class="comp-card">
+            <img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?q=80&w=500" alt="Chromebook">
+            <span class="tag" style="background:#17a2b8;">ChromeOS</span>
+            <h3>Galaxy Chromebook Go</h3>
+            <p>Lightweight, durable, and ready for campus learning with long battery life.</p>
+            <a href="#" class="btn">Explore</a>
+        </div>
+
+    </div>
+</body>
+</html>
